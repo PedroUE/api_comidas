@@ -1,0 +1,63 @@
+.shell {
+  max-width: 1120px;
+  margin: auto;
+  padding: 32px 16px;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.hero-card {
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: purple;
+}
+
+.subtitle,
+.empty-state,
+.error-message,
+.loading {
+  margin: 0;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.error-message {
+  color: red;
+  margin-bottom: 16px;
+}
+
+.pratos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.prato {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.prato img {
+  width: 100%;
+}
+
+.prato div {
+  padding: 12px;
+}
+
+.prato h3 {
+  margin: 0;
+}
